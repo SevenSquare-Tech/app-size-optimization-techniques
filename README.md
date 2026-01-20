@@ -6,6 +6,8 @@ This repository is a **Flutter workspace** that demonstrates multiple **app size
 
 The goal of this project is to help developers understand how different Flutter configurations, architectures, and platform-specific integrations can impact **application size**, **build output**, and **performance**.
 
+[A Complete Guide to Reduce Flutter App Size Without Affecting Its Performance.](https://www.sevensquaretech.com/reduce-flutter-app-size-without-affecting-performance-with-github/)
+
 ---
 
 ## SDK & Environment
